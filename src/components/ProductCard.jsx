@@ -26,31 +26,31 @@ export default function ProductCard({ product, onViewDetails }) {
       </div>
 
       {/* Editorial Content */}
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
         {product.availableModels && (
-          <span className="text-[11px] font-semibold tracking-wider uppercase text-[#008FA8] truncate">
+          <span className="text-xs font-semibold tracking-wider uppercase text-[#008FA8] truncate">
             {product.availableModels}
           </span>
         )}
 
         <h3
           onClick={() => onViewDetails(product)}
-          className="mt-1 cursor-pointer font-heading text-base sm:text-lg font-bold leading-snug text-[#103727] line-clamp-2 transition-colors group-hover:text-[#176343]"
+          className="mt-1.5 cursor-pointer font-heading text-lg sm:text-xl font-bold leading-snug text-[#103727] line-clamp-2 transition-colors group-hover:text-[#176343]"
         >
           {product.productName}
         </h3>
 
-        <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#202C29]/70 line-clamp-2">
+        <p className="mt-2 text-sm leading-relaxed text-[#202C29]/75 line-clamp-2">
           {product.shortDescription}
         </p>
 
         {/* Minimal Gold-Dot Features */}
         {topFeatures.length > 0 && (
-          <ul className="mt-4 flex-1 space-y-1.5 border-t border-[#103727]/8 pt-3.5">
+          <ul className="mt-4 flex-1 space-y-2 border-t border-[#103727]/8 pt-3.5">
             {topFeatures.map((feat, idx) => (
               <li
                 key={`${feat}-${idx}`}
-                className="flex items-center gap-2 text-xs text-[#202C29]/80"
+                className="flex items-center gap-2 text-xs sm:text-sm text-[#202C29]/85"
               >
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D4A84B]" />
                 <span className="line-clamp-1">{feat}</span>
@@ -64,19 +64,19 @@ export default function ProductCard({ product, onViewDetails }) {
           <button
             type="button"
             onClick={() => onViewDetails(product)}
-            className="inline-flex items-center justify-center gap-1 rounded-xl border border-[#103727]/15 bg-white px-3 py-2.5 text-xs font-semibold text-[#103727] transition-colors hover:border-[#103727] hover:bg-[#103727] hover:text-white cursor-pointer"
+            className="inline-flex items-center justify-center gap-1 rounded-xl border border-[#103727]/15 bg-white px-3 py-2.5 text-xs sm:text-sm font-semibold text-[#103727] transition-colors hover:border-[#103727] hover:bg-[#103727] hover:text-white cursor-pointer"
           >
             View Details
-            <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+            <ArrowUpRight className="h-4 w-4 shrink-0" />
           </button>
 
           <a
             href={getWhatsAppUrl(product.productName)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#103727] px-3 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#176343]"
+            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#103727] px-3 py-2.5 text-xs sm:text-sm font-semibold text-white transition-colors hover:bg-[#176343]"
           >
-            <MessageCircle className="h-3.5 w-3.5 shrink-0 text-[#D4A84B]" />
+            <MessageCircle className="h-4 w-4 shrink-0 text-[#D4A84B]" />
             Enquiry
           </a>
         </div>
