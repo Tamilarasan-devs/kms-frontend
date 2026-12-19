@@ -347,47 +347,47 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Kerala - Tirur */}
+              {/* Tirur Showroom */}
               <div className="rounded-2xl border border-[#103727]/12 bg-white p-5 shadow-xs">
                 <span className="inline-block rounded-full bg-[#F7F9F8] border border-[#103727]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#008FA8]">
-                  Kerala Showroom
+                  Tirur Showroom
                 </span>
                 <h3 className="mt-3 font-heading text-base font-bold text-[#103727]">
-                  Modern Kovai Machine Stores (Tirur)
+                  Modern Kovai Machine Stores
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-[#202C29]/75">
-                  5/249 E1, F1, J.K. Towers, Pookayil, Tirur, Malappuram Dist,
-                  Kerala – 676107.
+                  5/249 E1, F1, J.K. Towers, Pookayil, Tirur, Malappuram
+                  District, Kerala – 676107.
                 </p>
                 <div className="mt-3 pt-3 border-t border-gray-100 space-y-1 text-xs">
                   <a
                     href="tel:+918139031018"
                     className="block font-semibold text-[#103727] hover:text-[#008FA8]"
                   >
-                    +91 81390 31018
+                    8139031018
                   </a>
                   <a
-                    href="tel:+918300113211"
+                    href="tel:+918300111321"
                     className="block font-semibold text-[#103727] hover:text-[#008FA8]"
                   >
-                    +91 83001 13211
+                    8300111321
                   </a>
                   <a
                     href="tel:+918300114611"
                     className="block font-semibold text-[#103727] hover:text-[#008FA8]"
                   >
-                    +91 83001 14611
+                    8300114611
                   </a>
                 </div>
               </div>
 
-              {/* Kerala - Kannur */}
+              {/* Kannur Showroom */}
               <div className="rounded-2xl border border-[#103727]/12 bg-white p-5 shadow-xs">
                 <span className="inline-block rounded-full bg-[#F7F9F8] border border-[#103727]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#008FA8]">
-                  Kerala Showroom
+                  Kannur Showroom
                 </span>
                 <h3 className="mt-3 font-heading text-base font-bold text-[#103727]">
-                  KMS Machine Stores (Kannur)
+                  KMS Machine Stores
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-[#202C29]/75">
                   No. VII/131/1, Apsara Arcade, Ramatheru, Podikkundu, Kannur,
