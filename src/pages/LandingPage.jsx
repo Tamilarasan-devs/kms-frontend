@@ -4,6 +4,7 @@ import HomeAppHeader from '../components/HomeAppHeader';
 import ProductListing from '../components/ProductListing';
 import Footer from '../components/Footer';
 import MobileBottomBar from '../components/MobileBottomBar';
+import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import proprietorImg from '../assets/proprietor-kannan.jpg';
 
 export default function LandingPage() {
@@ -75,6 +76,7 @@ export default function LandingPage() {
       </main>
 
       <Footer />
+      <FloatingWhatsApp />
       <MobileBottomBar />
     </div>
   );

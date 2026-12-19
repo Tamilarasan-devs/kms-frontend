@@ -2,6 +2,7 @@ import Navbar from '../components/Navbar';
 import ProductListing from '../components/ProductListing';
 import Footer from '../components/Footer';
 import MobileBottomBar from '../components/MobileBottomBar';
+import FloatingWhatsApp from '../components/FloatingWhatsApp';
 
 export default function CataloguePage() {
   return (
@@ -11,6 +12,7 @@ export default function CataloguePage() {
         <ProductListing previewMode={false} />
       </main>
       <Footer />
+      <FloatingWhatsApp />
       <MobileBottomBar />
     </div>
   );

@@ -11,6 +11,7 @@ import {
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import MobileBottomBar from '../components/MobileBottomBar';
+import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
 export default function ContactPage() {
@@ -424,6 +425,7 @@ export default function ContactPage() {
       </main>
 
       <Footer />
+      <FloatingWhatsApp />
       <MobileBottomBar />
     </div>
   );
