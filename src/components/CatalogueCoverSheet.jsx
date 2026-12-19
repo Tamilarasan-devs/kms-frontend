@@ -76,7 +76,7 @@ export default function CatalogueCoverSheet() {
             <div className="relative mx-auto max-w-sm overflow-hidden rounded-3xl bg-[#103727] shadow-[0_24px_48px_rgba(16,55,39,0.16)]">
               <img
                 src={proprietorImg}
-                alt="Mrs. S. Kannan — Managing Proprietor"
+                alt="Mrs. Sunitha Kannan — Managing Proprietor"
                 className="h-80 sm:h-96 w-full object-cover object-top"
               />
               <div className="absolute inset-x-3 bottom-3 rounded-2xl border border-[#D4A84B]/40 bg-[#103727]/90 px-4 py-3 backdrop-blur-md">
@@ -84,7 +84,7 @@ export default function CatalogueCoverSheet() {
                   Managing Proprietor
                 </p>
                 <p className="font-heading text-base font-bold text-white">
-                  Mrs. S. Kannan
+                  Mrs. Sunitha Kannan
                 </p>
               </div>
             </div>
