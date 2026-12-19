@@ -8,7 +8,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-lg border-b border-[#D4A84B]/30 shadow-xs">
-      <div className="h-0.5 w-full bg-gradient-to-r from-[#123D2B] via-[#D4A84B] to-[#008FA8]" />
+      <div className="h-0.5 w-full bg-[#D4A84B]" />
 
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
         <Link to="/" aria-label="KMS Industries E-Catalogue">
@@ -62,7 +62,7 @@ export default function Navbar() {
             href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#123D2B] to-[#176343] px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm transition-all hover:brightness-110 border border-[#D4A84B]/50"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#103727] px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#176343] border border-[#D4A84B]/50"
           >
             <MessageCircle className="h-4 w-4 text-[#D4A84B]" />
             <span className="hidden xs:inline">WhatsApp</span> Enquiry

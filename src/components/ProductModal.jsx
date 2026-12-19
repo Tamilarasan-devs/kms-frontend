@@ -66,7 +66,7 @@ export default function ProductModal({ product, onClose }) {
         <div className="grid gap-6 p-5 sm:p-7 md:grid-cols-12">
           {/* Image Stage */}
           <div className="md:col-span-5">
-            <div className="flex h-64 sm:h-80 items-center justify-center rounded-2xl border border-[#D4A84B]/35 bg-gradient-to-b from-[#F7F9F8] to-white p-5 shadow-2xs">
+            <div className="flex h-64 sm:h-80 items-center justify-center rounded-2xl border border-[#D4A84B]/35 bg-[#F7F9F8] p-5 shadow-2xs">
               <img
                 src={product.image?.url}
                 alt={product.productName}
@@ -164,7 +164,7 @@ export default function ProductModal({ product, onClose }) {
                 href={getWhatsAppUrl(product.productName)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#123D2B] to-[#176343] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all hover:brightness-110 border border-[#D4A84B]/50"
+                className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 rounded-xl bg-[#103727] px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors hover:bg-[#176343] border border-[#D4A84B]/50"
               >
                 <MessageCircle className="h-4 w-4 text-[#D4A84B]" />
                 WhatsApp Enquiry

@@ -165,7 +165,7 @@ export default function ProductListing({ previewMode = false }) {
           <h2 className="mt-3 font-heading text-2xl sm:text-4xl font-bold tracking-tight text-[#123D2B]">
             {previewMode ? 'KMS Industries E-Catalogue' : 'Explore Our Product Catalogue'}
           </h2>
-          <div className="mt-3 h-1 w-16 rounded-full bg-gradient-to-r from-[#D4A84B] to-[#008FA8]" />
+          <div className="mt-3 h-1 w-16 rounded-full bg-[#D4A84B]" />
           <p className="mt-4 max-w-2xl text-base text-[#202C29]/80">
             {previewMode
               ? 'Featured food processing and commercial kitchen machinery. Click View More to explore our complete catalogue.'
@@ -270,7 +270,7 @@ export default function ProductListing({ previewMode = false }) {
         )}
 
         {/* Catalogue Banner Bar */}
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-[#123D2B] via-[#176343] to-[#123D2B] px-5 py-3 text-white shadow-sm border-b-2 border-[#D4A84B]">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#103727] px-5 py-3 text-white shadow-sm border-b-2 border-[#D4A84B]">
           <span className="font-heading text-sm sm:text-base font-bold tracking-wide text-[#D4A84B]">
             {previewMode
               ? 'Featured Machinery'
@@ -322,7 +322,7 @@ export default function ProductListing({ previewMode = false }) {
           <div className="mt-10 flex justify-center">
             <Link
               to="/catalogue"
-              className="inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-[#123D2B] to-[#176343] px-8 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:shadow-xl border border-[#D4A84B]/60"
+              className="inline-flex items-center gap-2.5 rounded-xl bg-[#103727] px-8 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#176343] hover:shadow-xl border border-[#D4A84B]/60"
             >
               View More Products
               <ArrowRight className="h-4 w-4 text-[#D4A84B]" />

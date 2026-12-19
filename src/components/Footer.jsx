@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer id="contact" className="bg-[#0E3122] text-white">
       {/* Golden accent line */}
-      <div className="h-1 w-full bg-gradient-to-r from-[#D4A84B] via-[#008FA8] to-[#D4A84B]" />
+      <div className="h-1 w-full bg-[#D4A84B]" />
 
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-12">

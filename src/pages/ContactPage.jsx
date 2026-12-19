@@ -43,7 +43,7 @@ export default function ContactPage() {
 
       <main className="flex-1">
         {/* Header Banner */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-[#0D2E20] via-[#123D2B] to-[#007B91] py-12 sm:py-16 text-white">
+        <section className="relative overflow-hidden bg-[#103727] py-12 sm:py-16 text-white border-b-2 border-[#D4A84B]">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
             <span className="inline-block rounded-full border border-[#D4A84B]/55 bg-[#0D2E20]/70 px-4 py-1 text-xs font-bold uppercase tracking-widest text-[#D4A84B]">
               Get in Touch
@@ -159,7 +159,7 @@ export default function ContactPage() {
                 href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[#123D2B] to-[#176343] px-6 py-3.5 text-sm font-bold text-white shadow-md transition-all hover:brightness-110 border border-[#D4A84B]/50"
+                className="flex w-full items-center justify-center gap-2 rounded-2xl bg-[#103727] px-6 py-3.5 text-sm font-bold text-white shadow-md transition-colors hover:bg-[#176343] border border-[#D4A84B]/50"
               >
                 <MessageCircle className="h-5 w-5 text-[#D4A84B]" />
                 Direct WhatsApp Enquiry
@@ -260,7 +260,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#123D2B] to-[#176343] px-7 py-3 text-sm font-bold text-white shadow-md transition-all hover:brightness-110 border border-[#D4A84B]/50 cursor-pointer"
+                    className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#103727] px-7 py-3 text-sm font-bold text-white shadow-md transition-colors hover:bg-[#176343] border border-[#D4A84B]/50 cursor-pointer"
                   >
                     <Send className="h-4 w-4 text-[#D4A84B]" />
                     Send Enquiry via WhatsApp
