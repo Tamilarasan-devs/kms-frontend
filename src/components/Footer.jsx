@@ -26,7 +26,7 @@ export default function Footer() {
           {/* Address */}
           <div className="md:col-span-4 space-y-3">
             <h3 className="font-heading text-xs font-bold uppercase tracking-widest text-[#D4A84B]">
-              Office &amp; Factory Address
+              Factory &amp; Main Branch
             </h3>
             <a
               href="https://share.google/vQcMUHcIRpK4CDUFl"
@@ -35,15 +35,21 @@ export default function Footer() {
               className="flex items-start gap-3 rounded-xl border border-[#D4A84B]/20 bg-[#123D2B]/60 p-4 text-sm leading-relaxed text-white/85 transition-colors hover:border-[#D4A84B]/60 hover:text-white"
             >
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D4A84B]" />
-              <div>
+              <div className="space-y-2">
                 <p>
-                  SF No.514, Palani Andavar Nagar,
-                  <br />
-                  Ranga Layout II, Nallampalayam,
-                  <br />
-                  Coimbatore – 641006, Tamil Nadu, India.
+                  <strong className="text-[#D4A84B]">Factory:</strong> SF
+                  No.514, Palani Andavar Nagar, Ranga Layout II, Nallampalayam,
+                  Coimbatore – 641006.
                 </p>
-                <span className="mt-2 inline-block text-xs font-semibold text-[#D4A84B] underline">
+                <p>
+                  <strong className="text-[#D4A84B]">Main Branch:</strong> No.6,
+                  813 UMS Building, Old Post Office Rd, Avinashi Rd
+                  (Gandhipuram), Coimbatore – 641018.
+                </p>
+                <p className="text-xs text-white/75">
+                  Showrooms: Chennai (Pallavaram) • Kerala (Tirur &amp; Kannur)
+                </p>
+                <span className="inline-block text-xs font-semibold text-[#D4A84B] underline">
                   Open in Google Maps
                 </span>
               </div>

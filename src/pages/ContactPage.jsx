@@ -278,6 +278,138 @@ export default function ContactPage() {
             </div>
           </div>
 
+          {/* Branches & Showrooms */}
+          <div className="mt-12">
+            <div className="mb-6 text-center">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#008FA8]">
+                Our Branches &amp; Showrooms
+              </span>
+              <h2 className="mt-1.5 font-heading text-2xl sm:text-3xl font-bold text-[#103727]">
+                Coimbatore • Chennai • Kerala
+              </h2>
+            </div>
+
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {/* Main Branch / Head Office */}
+              <div className="rounded-2xl border-2 border-[#D4A84B]/70 bg-[#103727] p-5 text-white shadow-sm">
+                <span className="inline-block rounded-full bg-[#D4A84B] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#103727]">
+                  Main Branch • Head Office
+                </span>
+                <h3 className="mt-3 font-heading text-base font-bold text-white">
+                  Gandhipuram / Avinashi Road, Coimbatore
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-white/80">
+                  No.6, 813 UMS Building, Old Post Office Road, Avinashi Road,
+                  Coimbatore – 641018, Tamil Nadu.
+                </p>
+                <div className="mt-3 pt-3 border-t border-white/15 space-y-1 text-xs">
+                  <a
+                    href="tel:+917845146401"
+                    className="block font-semibold text-[#D4A84B] hover:underline"
+                  >
+                    +91 78451 46401
+                  </a>
+                  <a
+                    href="tel:+919894710152"
+                    className="block font-semibold text-[#D4A84B] hover:underline"
+                  >
+                    +91 98947 10152
+                  </a>
+                </div>
+              </div>
+
+              {/* Chennai Showroom */}
+              <div className="rounded-2xl border border-[#103727]/12 bg-white p-5 shadow-xs">
+                <span className="inline-block rounded-full bg-[#F7F9F8] border border-[#103727]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#008FA8]">
+                  Chennai Showroom
+                </span>
+                <h3 className="mt-3 font-heading text-base font-bold text-[#103727]">
+                  KMS Industries &amp; Kovai Machine Stores
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#202C29]/75">
+                  Shop No. 52, GST Road, Pallavaram, Chennai – 600043, Tamil
+                  Nadu.
+                </p>
+                <div className="mt-3 pt-3 border-t border-gray-100 space-y-1 text-xs">
+                  <a
+                    href="tel:+919344124654"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 93441 24654
+                  </a>
+                  <a
+                    href="tel:+919597872888"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 95978 72888
+                  </a>
+                </div>
+              </div>
+
+              {/* Kerala - Tirur */}
+              <div className="rounded-2xl border border-[#103727]/12 bg-white p-5 shadow-xs">
+                <span className="inline-block rounded-full bg-[#F7F9F8] border border-[#103727]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#008FA8]">
+                  Kerala Showroom
+                </span>
+                <h3 className="mt-3 font-heading text-base font-bold text-[#103727]">
+                  Modern Kovai Machine Stores (Tirur)
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#202C29]/75">
+                  5/249 E1, F1, J.K. Towers, Pookayil, Tirur, Malappuram Dist,
+                  Kerala – 676107.
+                </p>
+                <div className="mt-3 pt-3 border-t border-gray-100 space-y-1 text-xs">
+                  <a
+                    href="tel:+918139031018"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 81390 31018
+                  </a>
+                  <a
+                    href="tel:+918300113211"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 83001 13211
+                  </a>
+                  <a
+                    href="tel:+918300114611"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 83001 14611
+                  </a>
+                </div>
+              </div>
+
+              {/* Kerala - Kannur */}
+              <div className="rounded-2xl border border-[#103727]/12 bg-white p-5 shadow-xs">
+                <span className="inline-block rounded-full bg-[#F7F9F8] border border-[#103727]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#008FA8]">
+                  Kerala Showroom
+                </span>
+                <h3 className="mt-3 font-heading text-base font-bold text-[#103727]">
+                  KMS Machine Stores (Kannur)
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#202C29]/75">
+                  No. VII/131/1, Apsara Arcade, Ramatheru, Podikkundu, Kannur,
+                  Kerala – 670004.
+                </p>
+                <div className="mt-3 pt-3 border-t border-gray-100 space-y-1 text-xs">
+                  <a
+                    href="tel:+919562505343"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 95625 05343
+                  </a>
+                  <a
+                    href="tel:+918075617922"
+                    className="block font-semibold text-[#103727] hover:text-[#008FA8]"
+                  >
+                    +91 80756 17922
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
           {/* Location Map */}
           <div className="mt-10 overflow-hidden rounded-2xl border border-[#D4A84B]/40 bg-white shadow-xs">
             <iframe
