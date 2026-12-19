@@ -95,6 +95,14 @@ export default function ContactPage() {
                       <br />
                       Coimbatore – 641006, Tamil Nadu, India.
                     </p>
+                    <a
+                      href="https://share.google/vQcMUHcIRpK4CDUFl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1.5 inline-block text-xs font-semibold text-[#008FA8] hover:underline"
+                    >
+                      Open in Google Maps →
+                    </a>
                   </div>
                 </div>
 

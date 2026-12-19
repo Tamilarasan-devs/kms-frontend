@@ -28,16 +28,26 @@ export default function Footer() {
             <h3 className="font-heading text-xs font-bold uppercase tracking-widest text-[#D4A84B]">
               Office &amp; Factory Address
             </h3>
-            <div className="flex items-start gap-3 rounded-xl border border-[#D4A84B]/20 bg-[#123D2B]/60 p-4 text-sm leading-relaxed text-white/85">
+            <a
+              href="https://share.google/vQcMUHcIRpK4CDUFl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-start gap-3 rounded-xl border border-[#D4A84B]/20 bg-[#123D2B]/60 p-4 text-sm leading-relaxed text-white/85 transition-colors hover:border-[#D4A84B]/60 hover:text-white"
+            >
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D4A84B]" />
-              <p>
-                SF No.514, Palani Andavar Nagar,
-                <br />
-                Ranga Layout II, Nallampalayam,
-                <br />
-                Coimbatore – 641006, Tamil Nadu, India.
-              </p>
-            </div>
+              <div>
+                <p>
+                  SF No.514, Palani Andavar Nagar,
+                  <br />
+                  Ranga Layout II, Nallampalayam,
+                  <br />
+                  Coimbatore – 641006, Tamil Nadu, India.
+                </p>
+                <span className="mt-2 inline-block text-xs font-semibold text-[#D4A84B] underline">
+                  Open in Google Maps
+                </span>
+              </div>
+            </a>
           </div>
 
           {/* Contact Links */}
