@@ -119,34 +119,34 @@ export default function ProductListing({
   }, [previewMode, selectedFilter, searchQuery, filteredProducts]);
 
   return (
-    <section id="products" className="bg-[#F7F9F8] py-4 sm:py-6">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6">
+    <section id="products" className="bg-[#F7F9F8] py-6 sm:py-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Categories Row */}
         <div>
-          <div className="flex items-center justify-between mb-3">
-            <h2 className="font-heading text-base sm:text-lg font-bold text-[#103727]">
+          <div className="flex items-center justify-between mb-4">
+            <h2 className="font-heading text-lg sm:text-2xl font-bold text-[#103727]">
               Categories
             </h2>
             {selectedFilter ? (
               <button
                 type="button"
                 onClick={() => setSelectedFilter(null)}
-                className="inline-flex items-center gap-1 text-xs font-semibold text-[#008FA8] hover:text-[#103727] cursor-pointer"
+                className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-[#008FA8] hover:text-[#103727] cursor-pointer"
               >
-                <RotateCcw className="h-3 w-3" />
+                <RotateCcw className="h-3.5 w-3.5" />
                 Reset
               </button>
             ) : (
               <Link
                 to="/catalogue"
-                className="text-xs font-semibold text-[#202C29]/60 hover:text-[#103727]"
+                className="text-xs sm:text-sm font-semibold text-[#202C29]/65 hover:text-[#103727]"
               >
                 View All
               </Link>
             )}
           </div>
 
-          <div className="flex items-start gap-4 overflow-x-auto pb-2 no-scrollbar">
+          <div className="flex items-start gap-5 overflow-x-auto pb-2 no-scrollbar">
             {categoryCircles.map((cat) => {
               const isActive = selectedFilter?.name === cat.name;
               return (
@@ -158,13 +158,13 @@ export default function ProductListing({
                       prev?.name === cat.name ? null : cat
                     )
                   }
-                  className="flex shrink-0 flex-col items-center gap-1.5 cursor-pointer group"
+                  className="flex shrink-0 flex-col items-center gap-2 cursor-pointer group"
                 >
                   <div
-                    className={`flex h-16 w-16 sm:h-18 sm:w-18 items-center justify-center rounded-full border-2 bg-white p-2 shadow-xs transition-all ${
+                    className={`flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full border-2 bg-white p-2.5 shadow-sm transition-all ${
                       isActive
                         ? 'border-[#D4A84B] ring-2 ring-[#D4A84B]/30 scale-105'
-                        : 'border-[#103727]/10 group-hover:border-[#D4A84B]/60'
+                        : 'border-[#103727]/12 group-hover:border-[#D4A84B]/60'
                     }`}
                   >
                     <img
@@ -174,10 +174,10 @@ export default function ProductListing({
                     />
                   </div>
                   <span
-                    className={`text-[11px] font-medium whitespace-nowrap ${
+                    className={`text-xs sm:text-sm font-medium whitespace-nowrap ${
                       isActive
                         ? 'font-bold text-[#103727]'
-                        : 'text-[#202C29]/75'
+                        : 'text-[#202C29]/80'
                     }`}
                   >
                     {cat.label}
@@ -190,14 +190,14 @@ export default function ProductListing({
 
         {/* Latest Products */}
         <div>
-          <div className="flex items-center justify-between mb-3">
-            <h2 className="font-heading text-base sm:text-lg font-bold text-[#103727]">
+          <div className="flex items-center justify-between mb-4">
+            <h2 className="font-heading text-lg sm:text-2xl font-bold text-[#103727]">
               {previewMode ? 'Latest Products' : 'All Products'}
             </h2>
             {previewMode && (
               <Link
                 to="/catalogue"
-                className="text-xs font-semibold text-[#202C29]/60 hover:text-[#103727]"
+                className="text-xs sm:text-sm font-semibold text-[#202C29]/65 hover:text-[#103727]"
               >
                 View All
               </Link>
@@ -205,7 +205,7 @@ export default function ProductListing({
           </div>
 
           {loading ? (
-            <div className="grid gap-3.5 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-4 lg:grid-cols-2">
               {Array.from({ length: 3 }).map((_, idx) => (
                 <ProductSkeleton key={idx} />
               ))}
@@ -215,7 +215,7 @@ export default function ProductListing({
               No matching machinery found.
             </div>
           ) : (
-            <div className="grid gap-3.5 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-4 lg:grid-cols-2">
               {displayedProducts.map((product) => (
                 <ProductCard
                   key={product._id}

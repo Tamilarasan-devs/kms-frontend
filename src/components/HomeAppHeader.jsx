@@ -90,12 +90,12 @@ export default function HomeAppHeader({ searchQuery, onSearchChange }) {
           )}
 
           {/* Location + Headline */}
-          <div className="mt-6 space-y-1">
-            <div className="inline-flex items-center gap-1.5 text-xs text-white/80">
-              <MapPin className="h-3.5 w-3.5 text-[#D4A84B]" />
+          <div className="mt-7 space-y-1.5">
+            <div className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-white/85">
+              <MapPin className="h-4 w-4 text-[#D4A84B]" />
               <span>Coimbatore, Tamil Nadu</span>
             </div>
-            <h1 className="font-heading text-xl sm:text-3xl font-bold tracking-tight text-white">
+            <h1 className="font-heading text-2xl sm:text-4xl font-bold leading-snug tracking-tight text-white">
               KMS Food Processing &amp; Kitchen Machinery
             </h1>
           </div>
@@ -103,22 +103,22 @@ export default function HomeAppHeader({ searchQuery, onSearchChange }) {
       </div>
 
       {/* Floating Search Bar overlapping curved bottom */}
-      <div className="mx-auto -mt-6 max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto flex max-w-2xl items-center gap-2 rounded-full border border-[#103727]/10 bg-white p-1.5 pl-4 shadow-[0_8px_24px_rgba(16,55,39,0.12)]">
-          <Search className="h-4 w-4 shrink-0 text-[#202C29]/45" />
+      <div className="mx-auto -mt-7 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-2xl items-center gap-2.5 rounded-full border border-[#103727]/10 bg-white p-2 pl-5 shadow-[0_10px_28px_rgba(16,55,39,0.14)]">
+          <Search className="h-5 w-5 shrink-0 text-[#202C29]/45" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder="Search for machinery..."
-            className="w-full bg-transparent text-sm text-[#202C29] placeholder:text-[#202C29]/45 outline-none"
+            className="w-full bg-transparent text-sm sm:text-base text-[#202C29] placeholder:text-[#202C29]/45 outline-none"
           />
           <Link
             to="/catalogue"
             aria-label="Open full catalogue"
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#103727] text-[#D4A84B] transition-colors hover:bg-[#176343]"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#103727] text-[#D4A84B] transition-colors hover:bg-[#176343]"
           >
-            <SlidersHorizontal className="h-4 w-4" />
+            <SlidersHorizontal className="h-4.5 w-4.5" />
           </Link>
         </div>
       </div>
